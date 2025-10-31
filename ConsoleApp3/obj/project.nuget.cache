@@ -1,0 +1,18 @@
+<<<<<<< HEAD
+{
+  "version": 2,
+  "dgSpecHash": "0tMTSP2xc5U=",
+  "success": true,
+  "projectFilePath": "D:\\Download\\DnD-Game-main(1)\\DnD-Game-main\\ConsoleApp3\\ConsoleApp3.csproj",
+  "expectedPackageFiles": [],
+  "logs": []
+=======
+{
+  "version": 2,
+  "dgSpecHash": "lCJ5ZYh2oqw=",
+  "success": true,
+  "projectFilePath": "D:\\Download\\DnD-Game-main(3)\\DnD-Game-main\\ConsoleApp3\\ConsoleApp3.csproj",
+  "expectedPackageFiles": [],
+  "logs": []
+>>>>>>> 2b8c1c8 (добавлен магазин)
+}

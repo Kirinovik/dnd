@@ -1,0 +1,67 @@
+{
+  "item-0001": {
+    "Id": "item-0001",
+    "InternalItemName": "Посох ученика",
+    "Availability": "InStock",
+    "Category": "Weapon",
+    "Condition": "New",
+    "SellerName": "Коралина",
+    "Description": "Простой посох для начинающих магов.",
+    "StockCount": 3,
+    "Price": 40.0,
+    "DateAdded": "2025-10-31T09:00:00Z",
+    "IsCursed": false
+  },
+  "item-0002": {
+    "Id": "item-0002",
+    "InternalItemName": "Боевой меч",
+    "Availability": "InStock",
+    "Category": "Weapon",
+    "Condition": "Used",
+    "SellerName": "Кузнец Леха",
+    "Description": "Надёжный меч для солдат.",
+    "StockCount": 1,
+    "Price": 60.0,
+    "DateAdded": "2025-10-30T15:20:00Z",
+    "IsCursed": false
+  },
+  "item-0003": {
+    "Id": "item-0003",
+    "InternalItemName": "Зелье лечения",
+    "Availability": "InStock",
+    "Category": "Potion",
+    "Condition": "New",
+    "SellerName": "Травница Луна",
+    "Description": "Восстанавливает 20 HP.",
+    "StockCount": 10,
+    "Price": 10.0,
+    "DateAdded": "2025-10-29T12:00:00Z",
+    "IsCursed": false
+  },
+  "item-0004": {
+    "Id": "item-0004",
+    "InternalItemName": "Меч судьбы",
+    "Availability": "Preorder",
+    "Category": "Artifact",
+    "Condition": "Refurbished",
+    "SellerName": "Странный тип",
+    "Description": "Легендарный меч — подозрительно дешёв.",
+    "StockCount": 0,
+    "Price": 380.0,
+    "DateAdded": "2025-10-28T08:45:00Z",
+    "IsCursed": true
+  },
+  "item-0005": {
+    "Id": "item-0005",
+    "InternalItemName": "Амулет мудрости",
+    "Availability": "OutOfStock",
+    "Category": "Artifact",
+    "Condition": null,
+    "SellerName": "Никитос",
+    "Description": "Амулет, немного потертый, даёт +5 к мане.",
+    "StockCount": 0,
+    "Price": 60.0,
+    "DateAdded": "2025-10-20T18:10:00Z",
+    "IsCursed": false
+  }
+}
